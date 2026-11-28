@@ -3,7 +3,7 @@
   "checkedAt": "2026-11-28",
   "officialVersion": "3.3",
   "betaVersion": "3.5.0",
-  "betaRevision": "20893147",
+  "betaRevision": "20904810",
   "entries": [
     {
       "id": "auto-beta-3-5-0-20893147",
@@ -65,6 +65,19 @@
       "url": "https://zzz.gachabase.net/agents/1651/kafka/beta?lang=en",
       "before": "Rev. 20691792",
       "after": "Rev. 20863416"
+    },
+    {
+      "id": "auto-beta-3-5-0-20904810",
+      "date": "2026-11-28",
+      "kind": "beta",
+      "status": "monitoring",
+      "title": "Nova revisao de teste v3.5.0 · 20904810",
+      "summary": "Revisao beta detectada; numeros requerem curadoria antes de alterar fichas.",
+      "areas": [
+        "Beta",
+        "Pendente de validacao"
+      ],
+      "url": "https://zzz.gachabase.net/changelog/beta?lang=en"
     },
     {
       "id": "auto-beta-3-4-5-20699967",
@@ -434,19 +447,6 @@
       "url": "https://zzz.gachabase.net/agents/1651/kafka/beta?lang=en",
       "before": "Rev. 20278274",
       "after": "Rev. 20283614"
-    },
-    {
-      "id": "auto-beta-3-4-3-20286631",
-      "date": "2026-11-08",
-      "kind": "beta",
-      "status": "monitoring",
-      "title": "Nova revisao de teste v3.4.3 · 20286631",
-      "summary": "Revisao beta detectada; numeros requerem curadoria antes de alterar fichas.",
-      "areas": [
-        "Beta",
-        "Pendente de validacao"
-      ],
-      "url": "https://zzz.gachabase.net/changelog/beta?lang=en"
     },
     {
       "id": "v5-hybrid-home",
