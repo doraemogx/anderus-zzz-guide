@@ -1,11 +1,7 @@
 {
   "agents": 62,
-  "stats": 59,
-  "withSkills": 59,
-  "numericFacts": 1039,
-  "failed": [
-    "Roxy Ifrita Pryce",
-    "Ye Shunguang",
-    "Trigger"
-  ]
+  "stats": 62,
+  "withSkills": 62,
+  "numericFacts": 1103,
+  "failed": []
 }
