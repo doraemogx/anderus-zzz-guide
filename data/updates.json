@@ -2,9 +2,38 @@
   "schema": 2,
   "checkedAt": "2026-12-12",
   "officialVersion": "3.3",
-  "betaVersion": "3.5.1",
-  "betaRevision": "21085242",
+  "betaVersion": "3.5.2",
+  "betaRevision": "21249598",
   "entries": [
+    {
+      "id": "auto-beta-3-5-2-21249598",
+      "date": "2026-12-12",
+      "kind": "beta",
+      "status": "monitoring",
+      "title": "Nova revisao de teste v3.5.2 · 21249598",
+      "summary": "Revisao beta detectada; numeros requerem curadoria antes de alterar fichas.",
+      "areas": [
+        "Beta",
+        "Pendente de validacao"
+      ],
+      "url": "https://zzz.gachabase.net/changelog/beta?lang=en"
+    },
+    {
+      "id": "auto-beta-agent-kafka-21213292",
+      "date": "2026-12-12",
+      "kind": "beta",
+      "status": "monitoring",
+      "title": "Kafka · nova revisão de kit 21213292",
+      "summary": "Revisão diferente da última observada. Multiplicadores e recomendações precisam ser reconferidos antes de serem publicados nas fichas.",
+      "areas": [
+        "Kafka",
+        "Kit beta",
+        "Conferir valores"
+      ],
+      "url": "https://zzz.gachabase.net/agents/1651/kafka/beta?lang=en",
+      "before": "Rev. 21038323",
+      "after": "Rev. 21213292"
+    },
     {
       "id": "auto-beta-3-5-1-21085242",
       "date": "2026-12-06",
@@ -411,38 +440,6 @@
       "url": "https://zzz.gachabase.net/agents/1601/sunbringer/beta?lang=en",
       "before": "Rev. 20286631",
       "after": "Rev. 20497240"
-    },
-    {
-      "id": "auto-beta-agent-robin-20492413",
-      "date": "2026-11-14",
-      "kind": "beta",
-      "status": "monitoring",
-      "title": "Robin · nova revisão de kit 20492413",
-      "summary": "Revisão diferente da última observada. Multiplicadores e recomendações precisam ser reconferidos antes de serem publicados nas fichas.",
-      "areas": [
-        "Robin",
-        "Kit beta",
-        "Conferir valores"
-      ],
-      "url": "https://zzz.gachabase.net/agents/1661/robin/beta?lang=en",
-      "before": "Rev. 20266797",
-      "after": "Rev. 20492413"
-    },
-    {
-      "id": "auto-beta-agent-kafka-20492413",
-      "date": "2026-11-14",
-      "kind": "beta",
-      "status": "monitoring",
-      "title": "Kafka · nova revisão de kit 20492413",
-      "summary": "Revisão diferente da última observada. Multiplicadores e recomendações precisam ser reconferidos antes de serem publicados nas fichas.",
-      "areas": [
-        "Kafka",
-        "Kit beta",
-        "Conferir valores"
-      ],
-      "url": "https://zzz.gachabase.net/agents/1651/kafka/beta?lang=en",
-      "before": "Rev. 20286631",
-      "after": "Rev. 20492413"
     },
     {
       "id": "v5-hybrid-home",
@@ -855,8 +852,8 @@
       "lastChecked": "2026-12-12"
     },
     "Kafka": {
-      "version": "3.5.1",
-      "revision": "21038323",
+      "version": "3.5.2",
+      "revision": "21213292",
       "url": "https://zzz.gachabase.net/agents/1651/kafka/beta?lang=en",
       "lastChecked": "2026-12-12"
     }
