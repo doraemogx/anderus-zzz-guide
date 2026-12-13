@@ -1,10 +1,23 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-12",
+  "checkedAt": "2026-12-13",
   "officialVersion": "3.3",
   "betaVersion": "3.5.2",
-  "betaRevision": "21249598",
+  "betaRevision": "21257109",
   "entries": [
+    {
+      "id": "auto-beta-3-5-2-21257109",
+      "date": "2026-12-13",
+      "kind": "beta",
+      "status": "monitoring",
+      "title": "Nova revisao de teste v3.5.2 · 21257109",
+      "summary": "Revisao beta detectada; numeros requerem curadoria antes de alterar fichas.",
+      "areas": [
+        "Beta",
+        "Pendente de validacao"
+      ],
+      "url": "https://zzz.gachabase.net/changelog/beta?lang=en"
+    },
     {
       "id": "auto-beta-3-5-2-21249598",
       "date": "2026-12-12",
@@ -426,22 +439,6 @@
       "url": "https://zzz.gachabase.net/changelog/beta?lang=en"
     },
     {
-      "id": "auto-beta-agent-sunbringer-20497240",
-      "date": "2026-11-14",
-      "kind": "beta",
-      "status": "monitoring",
-      "title": "Sunbringer · nova revisão de kit 20497240",
-      "summary": "Revisão diferente da última observada. Multiplicadores e recomendações precisam ser reconferidos antes de serem publicados nas fichas.",
-      "areas": [
-        "Sunbringer",
-        "Kit beta",
-        "Conferir valores"
-      ],
-      "url": "https://zzz.gachabase.net/agents/1601/sunbringer/beta?lang=en",
-      "before": "Rev. 20286631",
-      "after": "Rev. 20497240"
-    },
-    {
       "id": "v5-hybrid-home",
       "date": "2026-11-07",
       "kind": "site",
@@ -843,19 +840,19 @@
       "version": "3.5.1",
       "revision": "21038323",
       "url": "https://zzz.gachabase.net/agents/1601/sunbringer/beta?lang=en",
-      "lastChecked": "2026-12-12"
+      "lastChecked": "2026-12-13"
     },
     "Robin": {
       "version": "3.5.1",
       "revision": "21038323",
       "url": "https://zzz.gachabase.net/agents/1661/robin/beta?lang=en",
-      "lastChecked": "2026-12-12"
+      "lastChecked": "2026-12-13"
     },
     "Kafka": {
       "version": "3.5.2",
       "revision": "21213292",
       "url": "https://zzz.gachabase.net/agents/1651/kafka/beta?lang=en",
-      "lastChecked": "2026-12-12"
+      "lastChecked": "2026-12-13"
     }
   }
 }
