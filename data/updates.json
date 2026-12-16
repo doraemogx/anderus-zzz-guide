@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "checkedAt": "2026-12-15",
+  "checkedAt": "2026-12-16",
   "officialVersion": "3.3",
   "betaVersion": "3.5.2",
   "betaRevision": "21262118",
@@ -840,19 +840,19 @@
       "version": "3.5.1",
       "revision": "21038323",
       "url": "https://zzz.gachabase.net/agents/1601/sunbringer/beta?lang=en",
-      "lastChecked": "2026-12-15"
+      "lastChecked": "2026-12-16"
     },
     "Robin": {
       "version": "3.5.1",
       "revision": "21038323",
       "url": "https://zzz.gachabase.net/agents/1661/robin/beta?lang=en",
-      "lastChecked": "2026-12-15"
+      "lastChecked": "2026-12-16"
     },
     "Kafka": {
       "version": "3.5.2",
       "revision": "21213292",
       "url": "https://zzz.gachabase.net/agents/1651/kafka/beta?lang=en",
-      "lastChecked": "2026-12-15"
+      "lastChecked": "2026-12-16"
     }
   }
 }
