@@ -3,7 +3,7 @@
   "checkedAt": "2026-12-19",
   "officialVersion": "3.3",
   "betaVersion": "3.5.3",
-  "betaRevision": "21425291",
+  "betaRevision": "21437789",
   "entries": [
     {
       "id": "auto-beta-3-5-3-21425291",
@@ -11,6 +11,19 @@
       "kind": "beta",
       "status": "monitoring",
       "title": "Nova revisao de teste v3.5.3 · 21425291",
+      "summary": "Revisao beta detectada; numeros requerem curadoria antes de alterar fichas.",
+      "areas": [
+        "Beta",
+        "Pendente de validacao"
+      ],
+      "url": "https://zzz.gachabase.net/changelog/beta?lang=en"
+    },
+    {
+      "id": "auto-beta-3-5-3-21437789",
+      "date": "2026-12-19",
+      "kind": "beta",
+      "status": "monitoring",
+      "title": "Nova revisao de teste v3.5.3 · 21437789",
       "summary": "Revisao beta detectada; numeros requerem curadoria antes de alterar fichas.",
       "areas": [
         "Beta",
@@ -420,22 +433,6 @@
       ],
       "url": "https://zzz.gachabase.net/agents/1661/robin/beta?lang=en",
       "before": "Rev. 20507584",
-      "after": "Rev. 20528983"
-    },
-    {
-      "id": "auto-beta-agent-kafka-20528983",
-      "date": "2026-11-15",
-      "kind": "beta",
-      "status": "monitoring",
-      "title": "Kafka · nova revisão de kit 20528983",
-      "summary": "Revisão diferente da última observada. Multiplicadores e recomendações precisam ser reconferidos antes de serem publicados nas fichas.",
-      "areas": [
-        "Kafka",
-        "Kit beta",
-        "Conferir valores"
-      ],
-      "url": "https://zzz.gachabase.net/agents/1651/kafka/beta?lang=en",
-      "before": "Rev. 20514816",
       "after": "Rev. 20528983"
     },
     {
