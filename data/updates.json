@@ -3,7 +3,7 @@
   "checkedAt": "2026-12-20",
   "officialVersion": "3.3",
   "betaVersion": "3.5.3",
-  "betaRevision": "21444591",
+  "betaRevision": "21449960",
   "entries": [
     {
       "id": "auto-beta-3-5-3-21444591",
@@ -11,6 +11,19 @@
       "kind": "beta",
       "status": "monitoring",
       "title": "Nova revisao de teste v3.5.3 · 21444591",
+      "summary": "Revisao beta detectada; numeros requerem curadoria antes de alterar fichas.",
+      "areas": [
+        "Beta",
+        "Pendente de validacao"
+      ],
+      "url": "https://zzz.gachabase.net/changelog/beta?lang=en"
+    },
+    {
+      "id": "auto-beta-3-5-3-21449960",
+      "date": "2026-12-20",
+      "kind": "beta",
+      "status": "monitoring",
+      "title": "Nova revisao de teste v3.5.3 · 21449960",
       "summary": "Revisao beta detectada; numeros requerem curadoria antes de alterar fichas.",
       "areas": [
         "Beta",
@@ -415,22 +428,6 @@
         "Pendente de validacao"
       ],
       "url": "https://zzz.gachabase.net/changelog/beta?lang=en"
-    },
-    {
-      "id": "auto-beta-agent-sunbringer-20528983",
-      "date": "2026-11-15",
-      "kind": "beta",
-      "status": "monitoring",
-      "title": "Sunbringer · nova revisão de kit 20528983",
-      "summary": "Revisão diferente da última observada. Multiplicadores e recomendações precisam ser reconferidos antes de serem publicados nas fichas.",
-      "areas": [
-        "Sunbringer",
-        "Kit beta",
-        "Conferir valores"
-      ],
-      "url": "https://zzz.gachabase.net/agents/1601/sunbringer/beta?lang=en",
-      "before": "Rev. 20514816",
-      "after": "Rev. 20528983"
     },
     {
       "id": "v5-hybrid-home",
