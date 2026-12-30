@@ -6,6 +6,18 @@
   "betaRevision": "21468887",
   "entries": [
     {
+      "id": "auto-official-dcomnewsapp4162040view764086692771531036",
+      "date": "2026-12-25",
+      "kind": "official",
+      "status": "monitoring",
+      "title": "Zenless Zone Zero Version 3.5 \"In Our Times\" Special Program Announcement",
+      "summary": "Nova publicacao do canal oficial via Steam. Consulte o anuncio; as fichas nao foram alteradas automaticamente.",
+      "areas": [
+        "Noticias oficiais"
+      ],
+      "url": "https://store.steampowered.com/news/app/4162040/view/764086692771531036"
+    },
+    {
       "id": "auto-beta-3-5-3-21468887",
       "date": "2026-12-22",
       "kind": "beta",
@@ -416,18 +428,6 @@
       "url": "https://zzz.gachabase.net/agents/1651/kafka/beta?lang=en",
       "before": "Rev. 20528983",
       "after": "Rev. 20691792"
-    },
-    {
-      "id": "auto-official-dcomnewsapp4162040view701033125739758315",
-      "date": "2026-11-16",
-      "kind": "official",
-      "status": "monitoring",
-      "title": "Zenless Zone Zero Version 3.4 \"The Finality of the Day\" Special Program Announce",
-      "summary": "Nova publicacao do canal oficial via Steam. Consulte o anuncio; as fichas nao foram alteradas automaticamente.",
-      "areas": [
-        "Noticias oficiais"
-      ],
-      "url": "https://store.steampowered.com/news/app/4162040/view/701033125739758315"
     },
     {
       "id": "v5-hybrid-home",
